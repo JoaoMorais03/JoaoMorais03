@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=3D8B8F&center=true&vCenter=true&repeat=true&width=720&height=36&lines=Agent-first+internal+apps+at+Prozis;React+%2B+Java%2FQuarkus+%C2%B7+RAG+over+Qdrant;Expo+%2B+Cloudflare+Workers+%2B+Stripe+Connect;Rust+%2F+Tauri+%C2%B7+MCP+tools+for+AI+agents" alt="Focus areas" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=3D8B8F&center=true&vCenter=true&repeat=true&width=720&height=36&lines=Agent-first+internal+apps+at+Prozis;React+%2B+Java%2FQuarkus+%C2%B7+RAG+over+Qdrant;Expo+%2B+Cloudflare+Workers+%2B+Stripe+Connect" alt="Focus areas" />
 </div>
 
 <p align="center">
@@ -45,7 +45,6 @@ Stuff that actually matters:
 | Project | Status | What it is |
 |---------|--------|------------|
 | **[FlaviNight](https://joaomorais.dev/work/flavinight/)** | in development · private | Nightclub ticketing app for Portugal. Co-founder & sole engineer at FlaviByte — Expo / React Native app, one Cloudflare Worker (Hono, D1, R2), Stripe Connect payouts, signed QR tickets |
-| **[Bitácula](https://joaomorais.dev/work/bitacula/)** | in development · private | All-in-one macOS workbench built with a colleague — Rust + Tauri v2 + React/TS; markdown editor, encrypted team vault, Postgres/Kubernetes/Docker/Grafana tools, MCP server for AI agents |
 | **[Queima25](https://github.com/JoaoMorais03/Queima25)** | public | Offline iOS party game in Swift + SpriteKit — up to 15 players on one device, five challenge types |
 
 ---
@@ -53,11 +52,11 @@ Stuff that actually matters:
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,rust,swift,cs,react,vue,svelte,tauri,astro,tailwind,nodejs,spring,dotnet,postgres,sqlite,mongodb,docker,kubernetes,aws,cloudflare,githubactions,grafana&perline=8" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,swift,cs,react,vue,svelte,astro,tailwind,nodejs,spring,dotnet,postgres,sqlite,mongodb,docker,kubernetes,aws,cloudflare,githubactions,grafana&perline=8" alt="Stack" />
 </p>
 
 <p align="center">
-  Also: <code>Quarkus</code> · <code>Hono</code> · <code>Expo / React Native</code> · <code>Qdrant</code> · <code>Cloudflare D1 / R2</code> · <code>Stripe Connect</code> · <code>RAG</code> · <code>MCP</code> · <code>LLM tool use</code>
+  Also: <code>Quarkus</code> · <code>Hono</code> · <code>Expo / React Native</code> · <code>Qdrant</code> · <code>Cloudflare D1 / R2</code> · <code>Stripe Connect</code> · <code>RAG</code> · <code>LLM tool use</code>
 </p>
 
 ---
@@ -70,5 +69,5 @@ Stuff that actually matters:
 <details>
 <summary>Private work note</summary>
 
-Most of my work (Prozis, FlaviNight, Bitácula) lives in private repos, so it never shows up in these stats. Write-ups live on <a href="https://joaomorais.dev/work/">joaomorais.dev/work</a>.
+Most of my work (Prozis and FlaviNight) lives in private repos, so it never shows up in these stats. Write-ups live on <a href="https://joaomorais.dev/work/">joaomorais.dev/work</a>.
 </details>
